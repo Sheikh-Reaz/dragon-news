@@ -1,6 +1,7 @@
 import React from "react";
 import { CiShare2 } from "react-icons/ci";
 import { FaEye, FaRegBookmark, FaStar } from "react-icons/fa";
+import { Link } from "react-router";
 
 const NewsCard = ({ news }) => {
   const {
@@ -10,6 +11,7 @@ const NewsCard = ({ news }) => {
     rating,
     total_view,
     details,
+    id,
   } = news;
 
   // Format published date
@@ -54,7 +56,7 @@ const NewsCard = ({ news }) => {
         <h2 className="card-title">{title}</h2>
         <p className="text-gray-700 text-sm">
           {details.slice(0, 200)}...
-          <span className="text-blue-600 cursor-pointer"> Read More</span>
+          <Link to={`/news-details/${id}`} className="text-blue-600 cursor-pointer"> Read More</Link>
         </p>
 
         {/* Footer */}
