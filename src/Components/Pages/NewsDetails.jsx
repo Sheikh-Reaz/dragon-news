@@ -19,12 +19,12 @@ const NewsDetails = () => {
       <header className="py-3">
         <Header></Header>
       </header>
-      <main className="w-11/12 mx-auto grid grid-cols-12 gap-5 py-10">
-        <section className="col-span-9">
+      <main className="w-11/12 px-4 mx-auto gap-8 grid md:grid-cols-12">
+        <section className="md:col-span-9">
           <h2 className="font-bold mb-5">News Details</h2>
           <NewsDetailsCard news={news}></NewsDetailsCard>
         </section>
-        <aside className="col-span-3">
+        <aside className="md:col-span-3">
           <RightAside></RightAside>
         </aside>
       </main>
